@@ -1,0 +1,13 @@
+# Ruflo local secrets and runtime data
+.env
+.env.local
+.env.*.local
+.claude-flow/
+.claude/
+.swarm/
+
+# Firmware secrets (hardcoded in single-file sketches, so the whole file is ignored)
+firmware/pump_controller/pump_controller.ino
+firmware/tests/t02_wifi/t02_wifi.ino
+firmware/tests/t03_mqtt/t03_mqtt.ino
+firmware/tests/t05_integration/t05_integration.ino
